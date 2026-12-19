@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good morning, I'm DennisWasabi 🔐
 
-<!--
-**DennisWasabi/DennisWasabi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enjoy the process. Software engineer.
 
-Here are some ideas to get you started:
+**Daily drivers:** `Bash` · `Python & FastAPI` · `Haskell` · `Go & PostgreSQL` · `HTML & CSS` · `Rust & Linux`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A few things about me
+
+- 💬 Ask me about databases
+- 🔭 Currently building a self-hosted dashboard
+- 📍 Based in Raleigh, NC, USA
+
+_Have a good one!_
